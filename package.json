@@ -1,0 +1,12 @@
+{
+  "name": "orvian-action-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test lockfiles for the Orvian GitHub Action. Nothing here is installed or run.",
+  "dependencies": {
+    "is-number": "7.0.0",
+    "lodash": "4.17.20",
+    "ms": "2.1.2",
+    "nodemon": "1.11.0"
+  }
+}
