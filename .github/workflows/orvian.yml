@@ -14,6 +14,6 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: orvianhq/orvian@fb9ec2ba0d0de679ad23f04d3ec21b01c4c11429
+      - uses: orvianhq/orvian@ab588117370a5b70190109a224ca2ffb724e89df
         with:
           lockfile: package-lock.json
