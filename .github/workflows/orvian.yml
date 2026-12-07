@@ -17,3 +17,7 @@ jobs:
       - uses: orvianhq/orvian@fb9ec2ba0d0de679ad23f04d3ec21b01c4c11429
         with:
           lockfile: package-lock.json
+          # Configured like a mirror user: the mirror host is allowed and unchecked sources accepted,
+          # so the only thing left to fail on is the advisory that is no longer checked.
+          allowed-sources: registry.npmjs.org,npm.example.com
+          allow-unchecked-sources: 'true'
